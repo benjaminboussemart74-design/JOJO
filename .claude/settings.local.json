@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:dev.to)",
+      "Bash(curl:*)",
+      "WebFetch(domain:www.legifrance.gouv.fr)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(cmd /c \"wmic process where \"\"ProcessId=24996\"\" get Caption,CommandLine\")",
+      "Bash(tasklist:*)",
+      "Bash(powershell:*)",
+      "Bash(pnpm dev:api:*)",
+      "Bash(pnpm add:*)"
+    ]
+  }
+}

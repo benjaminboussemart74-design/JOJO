@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+/* Styles pour une meilleure lisibilité des textes juridiques */
+.legal-text {
+  @apply text-base leading-relaxed;
+}
+
+.legal-text p {
+  @apply mb-4;
+}
+
+.legal-text h1,
+.legal-text h2,
+.legal-text h3 {
+  @apply font-semibold mb-2 mt-6;
+}

@@ -1,0 +1,21 @@
+{
+  "name": "journal-officiel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Application web et mobile pour consulter le Journal Officiel français",
+  "scripts": {
+    "dev:api": "pnpm --filter @jo/api dev",
+    "dev:web": "pnpm --filter @jo/web dev",
+    "dev": "pnpm run --parallel dev:api dev:web",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean"
+  },
+  "keywords": ["journal-officiel", "legifrance", "france", "law"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
